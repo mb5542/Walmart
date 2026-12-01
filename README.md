@@ -1,5 +1,5 @@
 # Walmart
-Analysis of walmart shop sales data
+Analysis of walmart shop sales data.
 
 
 
